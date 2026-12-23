@@ -292,6 +292,7 @@ _Tailwind/React components, Figma kits, icons, themes, animations_
 - **[NateUI](https://nateui.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **30% OFF** Basic and All-Access one-time (Basic from $55.30) · code `BF30` · 🗓 ~~Nov 23, 2026 - Dec 1, 2026~~<br>Themeable React and Tailwind CSS UI kit: free MIT components, Pro blocks and 4 Next.js app templates, with a hosted MCP for coding agents
 - **[ThreeDee](https://www.threedee.design/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **30% OFF** single 3D models, packs, both lifetime libraries and Nova credits · code `BLACK30` · 🗓 ~~Nov 24, 2026 - Dec 2, 2026~~<br>Stylized rigged 3D characters, standalone models and modular packs
 - **[ReUI](https://reui.io/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** every licence · no code needed · 🗓 ~~Nov 25, 2026 - Nov 30, 2026~~<br>The agent-ready layer for shadcn/ui
+- **[SpriteAI.io](https://spriteai.io/christmas-sale)**: **15% off first year on Starter/Pro/Studio annual plans** · auto-applied · $19 Holiday Pack (800 non-expiring credits, one per workspace) · ends Jan 6, 2027 23:59 UTC · 🗓 Dec 22, 2026 - Jan 6, 2027<br>Turn a character reference into animated sprites and matching 2D game assets.
 
 <sub>[↑ Back to contents](#-contents)</sub>
 
